@@ -74,3 +74,4 @@ No. The sample library location is unchanged between 2025.x and 2026.2, and the 
 UJAM is a trademark of UJAM Music Technology GmbH. Virtual Drummer Solid 2 is developed and published by UJAM; this page documents release history and upgrade steps for the Windows build.
 
 <!-- m:022ef61276 -->
+
